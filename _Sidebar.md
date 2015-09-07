@@ -1,1 +1,1 @@
-**> A daily record of progress**
+** A daily record of progress**
